@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moving Train</title>
+  <script type="text/javascript">
+    var img = null;
+
+    function init() {
+      img = document.getElementById("train");
+      img.style.position = "relative";
+      img.style.left = "0px";
+    }
+
+    function moveRight() {
+      img.style.left = parseInt(img.style.left) + 50 + "px";
+    }
+
+    window.onload = init;
+  </script>
+</head>
+<body>
+  <h1 style="text-align: center;">Welcome to the Moving Train Simulation</h1>
+  <p style="text-align: center;">Experience the thrill of a moving train with our interactive simulation.</p>
+
+  <center>
+    <!-- Added ID to the image -->
+    <img id="train" src="https://www.shutterstock.com/image-vector/colorful-cartoon-train-on-white-600nw-1568747704.jpg" widht="300">
+
+    <p>Click the button below</p>
+    <button type="button" onclick="moveRight()">Start Simulation</button>
+  </center>
+</body>
+</html>

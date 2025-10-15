@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>MobileMart — Demo</title>
+<style>
+  :root{
+    --accent:#0b5cff;
+    --muted:#6b7280;
+    --card:#ffffff;
+    --bg:#f3f6fb;
+  }
+  *{box-sizing:border-box}
+  body{font-family:Arial,Helvetica,sans-serif;margin:0;background:var(--bg);color:#111}
+  .container{max-width:1100px;margin:28px auto;padding:0 16px}
+  .hero{
+    background:linear-gradient(90deg,#fef3c7,#ffd8a8);
+    border-radius:10px;padding:28px;display:flex;gap:20px;align-items:center;flex-wrap:wrap;
+  }
+  .hero .left{flex:1;min-width:260px}
+  .hero h1{margin:0 0 8px;font-size:24px}
+  .hero p{margin:0;color:var(--muted)}
+  .hero .cta{margin-top:12px;padding:10px 16px;background:var(--accent);color:#fff;border-radius:6px;border:none;cursor:pointer}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:20px}
+  .card{background:var(--card);border-radius:10px;padding:12px;box-shadow:0 6px 18px rgba(2,6,23,0.06);display:flex;flex-direction:column;gap:10px}
+  .card img{width:100%;height:180px;object-fit:cover;border-radius:8px}
+  .card .title{font-weight:600;font-size:16px}
+  .card .specs{color:var(--muted);font-size:13px}
+  .card .price{font-weight:700;color:#111;margin-top:auto}
+  .card .actions{display:flex;gap:8px;align-items:center}
+  .btn{padding:8px 10px;border-radius:6px;border:none;cursor:pointer}
+  .btn-primary{background:var(--accent);color:#fff}
+  .compare{background:#eef2ff;color:var(--accent)}
+  @media (max-width:520px){
+    .hero{padding:18px}
+    .card img{height:150px}
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <div class="left">
+        <h1>Find the perfect smartphone</h1>
+        <p>Browse, compare and buy latest mobiles & accessories — fast and secure checkout.</p>
+        <button class="cta">Shop Now</button>
+      </div>
+      <div class="right">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.2jOzuTnyFJ74Nxo4lLySfQHaEO?pid=Api&P=0&h=180" alt="phones" style="border-radius:8px">
+      </div>
+    </div>
+
+    <div class="grid" aria-live="polite">
+      <!-- Product Card -->
+      <article class="card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.B2YZ7IHjg2pFhxMVYmSUTgHaEK?pid=Api&P=0&h=180" alt="Phone Model A">
+        <div class="title">Phone Model A</div>
+        <div class="specs">8GB • 128GB • 50MP Camera</div>
+        <div class="price">₹24,999</div>
+        <div class="actions">
+          <button class="btn btn-primary">Add to Cart</button>
+          <button class="btn compare">Compare</button>
+        </div>
+      </article>
+
+      <!-- Duplicate card for demo -->
+      <article class="card">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.5ADF061lf-zkJlxdOXIujAHaEK?pid=Api&P=0&h=180" alt="Phone Model B">
+        <div class="title">Phone Model B</div>
+        <div class="specs">6GB • 64GB • 48MP Camera</div>
+        <div class="price">₹18,000</div>
+        <div class="actions">
+          <button class="btn btn-primary">Add to Cart</button>
+          <button class="btn compare">Compare</button>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</body>
+</html>

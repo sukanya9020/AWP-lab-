@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AJAX Example</title>
+</head>
+<body>
+  <h2>AJAX Fetch Example</h2>
+  <button onclick="loadData()">Fetch Data</button>
+  <div id="output"></div>
+
+  <script>
+    function loadData() {
+      var xhr = new XMLHttpRequest();
+      xhr.open("GET", "https://jsonplaceholder.typicode.com/posts/1", true);
+      xhr.onreadystatechange = function () {
+        if (xhr.readyState === 4 && xhr.status === 200) {
+          var data = JSON.parse(xhr.responseText);
+          document.getElementById("output").innerHTML =
+            "<h3>" + data.title + "</h3><p>" + data.body + "</p>";
+        }
+      };
+      xhr.send();
+    }
+  </script>
+</body>
+</html>
